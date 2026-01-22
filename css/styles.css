@@ -60,3 +60,15 @@ small, .text-muted{ color: var(--muted) !important; }
 .link-light:hover{ text-decoration: underline; }
 
 .container-narrow{ max-width: 520px; }
+label {
+  color: #e5e7eb; /* gris claro */
+  font-weight: 500;
+}
+
+::placeholder {
+  color: #9ca3af; /* gris claro visible */
+  opacity: 1;
+}
+.card h2 {
+  color: #f9fafb;
+}
