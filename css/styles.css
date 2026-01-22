@@ -72,3 +72,32 @@ label {
 .card h2 {
   color: #f9fafb;
 }
+/* ===== Corrección contraste tablas ===== */
+
+.table {
+  background-color: transparent;
+  color: #e5e7eb; /* texto claro */
+}
+
+.table thead th {
+  color: #f9fafb;              /* encabezados bien visibles */
+  font-weight: 600;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.table tbody td {
+  color: #e5e7eb;              /* texto filas */
+}
+
+.table tbody tr {
+  background-color: transparent;
+}
+
+.table tbody tr:hover {
+  background-color: rgba(255,255,255,0.06);
+}
+
+/* Mensaje "Sin transacciones" */
+.table .text-muted {
+  color: #cbd5e1 !important;   /* sube contraste */
+}
